@@ -18,4 +18,12 @@
 ---
 
 ## Ringkasan
-Dashboard interaktif untuk mengevaluasi performa penjualan, mengelompokkan produk prioritas (**Kelas A, B, C**), dan memantau frekuensi kekosongan stok (*stockout*) pada data apotek ritel periode 2023–2025.
+Dashboard interaktif untuk mengevaluasi performa penjualan (**Rp 12,60 M** dari **2.971 jenis produk**), mengelompokkan produk prioritas (**Kelas A, B, C**), dan memantau frekuensi kekosongan stok (*stockout*) pada data apotek ritel periode 2023–2025.
+
+## Temuan Utama
+* **Pareto ABC:** Hanya **697 produk Kelas A (23,5%)** yang menyumbang **80% total omzet**, sementara **52,1% produk (Kelas C)** hanya berkontribusi **5% omzet**.
+* **Risiko Stok Kosong:** Sebanyak **~99% produk Kelas A** tercatat pernah kosong dengan total **16.232 kejadian *stockout***, sehingga butuh *safety stock* dan *reorder point* yang lebih ketat.
+* **Kualitas Master Data:** Kategori *Belum Terkategori* masih menyumbang sekitar **Rp 2,82 M** dan perlu dirapikan untuk akurasi pelaporan.
+
+## Sumber Data
+Dataset transaksi apotek ritel (IRPD 2023–2025) diambil dari [Nama Dataset / Sumber Asli](https://link-dataset-kamu-di-sini).
