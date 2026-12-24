@@ -19,12 +19,3 @@
 
 ## Ringkasan
 Dashboard interaktif untuk mengevaluasi performa penjualan, mengelompokkan produk prioritas (**Kelas A, B, C**), dan memantau frekuensi kekosongan stok (*stockout*) pada data apotek ritel periode 2023–2025.
-
-## Temuan Utama
-* **23,5% jenis produk (Kelas A)** menyumbang **80% total omzet**.
-* **~99% produk Kelas A** tercatat pernah mengalami stok kosong, sehingga butuh *safety stock* yang lebih ketat.
-
-## Cara Menjalankan di Lokal
-```bash
-pip install -r requirements.txt
-streamlit run app.py
