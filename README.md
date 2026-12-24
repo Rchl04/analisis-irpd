@@ -26,4 +26,4 @@ Dashboard interaktif untuk mengevaluasi performa penjualan (**Rp 12,60 M** dari 
 * **Kualitas Master Data:** Kategori *Belum Terkategori* masih menyumbang sekitar **Rp 2,82 M** dan perlu dirapikan untuk akurasi pelaporan.
 
 ## Sumber Data
-Dataset transaksi apotek ritel (IRPD 2023–2025) diambil dari [Nama Dataset / Sumber Asli](https://link-dataset-kamu-di-sini).
+Dataset transaksi apotek ritel (IRPD 2023–2025) dari [Mendeley Data](https://data.mendeley.com/datasets/w6zjtdjk9m/3).
